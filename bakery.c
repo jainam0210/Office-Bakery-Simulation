@@ -1,4 +1,3 @@
-//LLM Generated Code Begins 
 #include <stdio.h>
 #include <stdlib.h>
 #include <pthread.h>
@@ -277,4 +276,3 @@ void *chef_thread(void *arg) {
     }
     return NULL;
 }
-//LLM Generated Code Ends
